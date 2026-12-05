@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/AtharvCodeCraft/My-DSA-Series/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/AtharvCodeCraft/My-DSA-Series/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/AtharvCodeCraft/My-DSA-Series/tree/master/0056-merge-intervals) |
+| [0068-text-justification](https://github.com/AtharvCodeCraft/My-DSA-Series/tree/master/0068-text-justification) |
 | [0074-search-a-2d-matrix](https://github.com/AtharvCodeCraft/My-DSA-Series/tree/master/0074-search-a-2d-matrix) |
 | [0118-pascals-triangle](https://github.com/AtharvCodeCraft/My-DSA-Series/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/AtharvCodeCraft/My-DSA-Series/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -134,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0068-text-justification](https://github.com/AtharvCodeCraft/My-DSA-Series/tree/master/0068-text-justification) |
 | [1260-shift-2d-grid](https://github.com/AtharvCodeCraft/My-DSA-Series/tree/master/1260-shift-2d-grid) |
 | [2022-convert-1d-array-into-2d-array](https://github.com/AtharvCodeCraft/My-DSA-Series/tree/master/2022-convert-1d-array-into-2d-array) |
 | [2390-removing-stars-from-a-string](https://github.com/AtharvCodeCraft/My-DSA-Series/tree/master/2390-removing-stars-from-a-string) |
@@ -214,6 +216,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/AtharvCodeCraft/My-DSA-Series/tree/master/0020-valid-parentheses) |
+| [0068-text-justification](https://github.com/AtharvCodeCraft/My-DSA-Series/tree/master/0068-text-justification) |
 | [0115-distinct-subsequences](https://github.com/AtharvCodeCraft/My-DSA-Series/tree/master/0115-distinct-subsequences) |
 | [0125-valid-palindrome](https://github.com/AtharvCodeCraft/My-DSA-Series/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/AtharvCodeCraft/My-DSA-Series/tree/master/0151-reverse-words-in-a-string) |
